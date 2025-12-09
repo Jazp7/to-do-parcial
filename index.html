@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lista de Tareas Estudiantil</title>
+</head>
+<body>
+  <div id="app">
+    <h1>Lista de Tareas Estudiantil</h1>
+    <div class="card">
+      <h2>Nueva Tarea</h2>
+      <form id="task-form">
+        <div class="form-group">
+          <label for="subject">Materia:</label>
+          <input type="text" id="subject" placeholder="ej. Matemáticas" required />
+        </div>
+        <div class="form-group">
+          <label for="activity">Actividad:</label>
+          <input type="text" id="activity" placeholder="ej. Tarea de Álgebra" required />
+        </div>
+        <div class="form-group">
+          <label for="dueDate">Fecha de Entrega:</label>
+          <input type="date" id="dueDate" required />
+        </div>
+        <button type="submit" id="add-btn">Agregar Tarea</button>
+      </form>
+    </div>
+    <div class="card">
+      <h2>Lista de Tareas</h2>
+      <table id="task-table">
+        <thead>
+          <tr>
+            <th>N.°</th>
+            <th>Materia</th>
+            <th>Actividad</th>
+            <th>Fecha de Entrega</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Tasks will be injected here -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
